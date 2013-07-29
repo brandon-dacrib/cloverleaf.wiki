@@ -29,6 +29,7 @@ Send notifications via any of the supported methods below.
 * email
 * sms 
 * growl
+
 You must configure the following directives in your cloverleaf.conf 
 1. from_email
 2. google_voice_user
