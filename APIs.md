@@ -8,8 +8,8 @@ require 'net/http'
 result = Net::HTTP.get(URI.parse('http://yourserver:4567'), '/say/hello%20world')
 ```
 bash
-```bash
-wget -O /dev/null http://yourserver:4567/say/hello%20world
+```shell
+curl http://yourserver:4567/say/hello%20world
 ```
 python
 ```python
@@ -18,5 +18,10 @@ resp, content = httplib2.Http().request("http://yourserver:4567/say/hello%20worl
 ```
 
 ### /do
+```shell
+status curl http://yourserver:4567/do/nodeid/status
+on "wget -O /dev/null http://yourserver:4567/do/nodeid/1"
+off "wget -O /dev/null http://yourserver:4567/do/nodeid/0"
+```
 ### /notify
 ### /play
