@@ -18,6 +18,7 @@ resp, content = httplib2.Http().request("http://yourserver:4567/say/hello%20worl
 ```
 
 ### /do
+All of the actions that make a change in the physical world such as toggling a light or switch are listed under the do API. More documentation on supported devices and calls to come. 
 ```shell
 status curl http://yourserver:4567/do/nodeid/status
 on "wget -O /dev/null http://yourserver:4567/do/nodeid/1"
