@@ -1,0 +1,1 @@
+<img src="https://docs.google.com/drawings/d/11l1NVXZnwyDFaAD7JPb3f_WBsg2ZSJNeYFSN89BED2w/pub?w=960&amp;h=720">
