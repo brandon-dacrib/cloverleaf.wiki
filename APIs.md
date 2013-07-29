@@ -26,9 +26,9 @@ off "wget -O /dev/null http://yourserver:4567/do/nodeid/0"
 ```
 ### /notify
 Send notifications via any of the supported methods below.
-* email
-* sms 
-* growl
+* email  
+* sms
+* growl 
 
 You must configure the following directives in your cloverleaf.conf 
 * from_email
