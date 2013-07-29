@@ -31,8 +31,8 @@ Send notifications via any of the supported methods below.
 * growl
 
 You must configure the following directives in your cloverleaf.conf 
-1. from_email
-2. google_voice_user
-3. google_voice_pass
+* from_email
+* google_voice_user
+* google_voice_pass
 
 ### /play
