@@ -25,4 +25,13 @@ on "wget -O /dev/null http://yourserver:4567/do/nodeid/1"
 off "wget -O /dev/null http://yourserver:4567/do/nodeid/0"
 ```
 ### /notify
+Send notifications via any of the supported methods below.
+*email
+*sms
+*growl
+You must configure the following directives in your cloverleaf.conf 
+from_email
+google_voice_user
+google_voice_pass
+
 ### /play
