@@ -21,6 +21,6 @@ bundle install
 cd cloverleaf/app/
 ruby app.rb
 ```
-NOTE: cloverleaf requires ruby 2.x. I reccomend using [rvm](https://rvm.io/) to install that if your OS doesn't come with a package. 
+NOTE: cloverleaf requires ruby 2.x. I recommend using [rvm](https://rvm.io/) to install that if your OS doesn't come with a package. 
 
 # Dependencies 
