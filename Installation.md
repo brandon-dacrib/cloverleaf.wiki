@@ -4,7 +4,7 @@
 sudo apt-get install mpg123 wget libxml2 libxslt libavahi-compat-libdnssd-dev
 ```
 
-2.Grab the source.
+2. Grab the source.
 ```
 git clone https://github.com/brandon-dacrib/cloverleaf.git
 ```
