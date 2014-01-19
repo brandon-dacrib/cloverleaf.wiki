@@ -1,7 +1,7 @@
 # How to install cloverleaf
 1. Install the needed packages.
 ```shell
-sudo apt-get install mpg123 wget libxml2 libxslt libavahi-compat-libdnssd-dev
+sudo apt-get install mpg123 lame wget libxml2 libxslt libavahi-compat-libdnssd-dev
 ```
 
 2. Grab the source.
@@ -16,7 +16,10 @@ cd cloverleaf/app/bundle
 bundle install
 ```
 
-4. Have fun.
+4. Edit your cloverleaf.conf (more information on the configuration page)
+```
+
+5. Have fun.
 ```
 cd cloverleaf/app/
 ruby app.rb
