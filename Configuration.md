@@ -26,4 +26,26 @@ isy_pass = admin
 limitlessled-rgb-wifi_bridge_ip = 192.168.1.x
 limitlessled-rgb-wifi_bridge_port = 50000
 ```
-## adding a recurring task 
+## adding a recurring task
+cloverleaf uses the whenever gem to schedule recurring tasks via cron. https://github.com/javan/whenever 
+Documentation is available there, but it is fairly simple. Here is a sample config/schedule.rb
+```
+# Use this file to easily define all of your cron jobs.
+cwd = Dir.pwd
+currenthour = Time.now.strftime("%-l%p")
+
+every '00 08-22 * * 1-5' do
+	command "#{cwd}/modules/get-current-hour.rb &> /dev/null"
+end
+
+every '00 10-22 * * 0,6' do
+	command "#{cwd}/modules/get-current-hour.rb &> /dev/null"
+end
+
+every :weekday, :at => '7:30pm' do
+	command "#{cwd}/modules/say.rb 'Gabriel get in the shower' "
+end
+```
+
+Just modify that and run "whenever -w" to write your changes to cron. 
+NOTE: This will overwrite the cron entries for that user. 
