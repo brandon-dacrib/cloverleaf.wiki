@@ -17,7 +17,6 @@ bundle install
 ```
 
 4. Edit your cloverleaf.conf (more information on the configuration page)
-```
 
 5. Have fun.
 ```
