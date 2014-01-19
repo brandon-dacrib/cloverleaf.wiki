@@ -25,5 +25,5 @@ isy_pass = admin
 # the ip/port to your limitlessled wifi bridge http://www.limitlessled.com/
 limitlessled-rgb-wifi_bridge_ip = 192.168.1.x
 limitlessled-rgb-wifi_bridge_port = 50000
-
+```
 ## adding a recurring task 
