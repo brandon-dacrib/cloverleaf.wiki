@@ -1,4 +1,4 @@
-# sample cloverleaf.conf
+## sample cloverleaf.conf
 ```
 # your credentials so that the system can send e-mails as you 
 from_email = youruser@gmail.com
@@ -25,3 +25,5 @@ isy_pass = admin
 # the ip/port to your limitlessled wifi bridge http://www.limitlessled.com/
 limitlessled-rgb-wifi_bridge_ip = 192.168.1.x
 limitlessled-rgb-wifi_bridge_port = 50000
+
+## adding a recurring task 
