@@ -1,28 +1,28 @@
 # How to install cloverleaf
-1. Install the needed packages.
+ 1. Install the needed packages.
 ```shell
 sudo apt-get install mpg123 lame wget libxml2 libxslt libavahi-compat-libdnssd-dev
 ```
 
-2. Grab the source.
+ 2. Grab the source.
 ```
 git clone https://github.com/brandon-dacrib/cloverleaf.git
 ```
 
-3. Install the needed rubygems.
+ 3. Install the needed rubygems.
 ```
 gem install bundle
 cd cloverleaf/app/bundle
 bundle install
+cd ../
 ```
 
-4. Create your database
+ 4. Create your database
 ```
-cd ../
 ruby modules/create-db.rb
 ```
 
-5. Have fun.
+ 5. Have fun.
 ```
 ruby app.rb
 ```
