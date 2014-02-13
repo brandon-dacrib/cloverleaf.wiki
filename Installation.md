@@ -16,11 +16,14 @@ cd cloverleaf/app/bundle
 bundle install
 ```
 
-4. Edit your cloverleaf.conf (more information on the configuration page)
+4. Create your database
+```
+cd ../
+ruby modules/create-db.rb
+```
 
 5. Have fun.
 ```
-cd cloverleaf/app/
 ruby app.rb
 ```
 
