@@ -1,7 +1,7 @@
 # How to install cloverleaf
 # Install the needed packages.
 ```shell
-sudo apt-get install mpg123 lame wget libxml2 libxslt libavahi-compat-libdnssd-dev
+sudo apt-get install mpg123 lame wget libxml2 libxslt-dev libavahi-compat-libdnssd-dev
 ```
 
 # Grab the source.
